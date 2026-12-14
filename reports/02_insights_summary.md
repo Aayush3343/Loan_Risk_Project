@@ -52,7 +52,17 @@ Our 0–100 composite risk score combines credit grade, interest rate, capped DT
 
 ---
 
-## 2. Strategic Recommendations
+## 2. Power BI Dashboard Visuals (`Loan_Risk_Dashboard.pbix`)
+
+![Power BI Executive Overview](figures/pbi_01_executive_overview.png)
+
+![Power BI Risk Matrix & Trends](figures/pbi_02_risk_matrix_and_trends.png)
+
+![Power BI Loan Detail](figures/pbi_03_loan_detail.jpg)
+
+---
+
+## 3. Strategic Recommendations
 
 1. **Apply Enhanced Manual Underwriting on `RB4 - Critical Risk` (`1,712` loans):** Require verified income and stricter DTI caps (`<= 35%`) for `RB4` applications, especially in Grades `D–G`.
 2. **Tighten Pricing & Purpose Screening on `house`, `moving`, and `medical` Loans:** Conduct secondary affordability checks where high-risk purposes intersect with `Low (<$40K)` income or `LTI > 40%`.

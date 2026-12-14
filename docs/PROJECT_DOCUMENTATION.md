@@ -138,6 +138,14 @@ Implemented in [powerbi/Loan_Risk_Dashboard.pbix](../powerbi/Loan_Risk_Dashboard
 - **Page 3 — `Loan Detail` (Drill-Through):**
   - Configured with `grade` and `risk_band_name` drill-through filters, a `Back` navigation button, and loan-level underwriting table (`loan_id`, `sub_grade`, `loan_purpose_clean`, `income_band`, `risk_score`, `loan_status_clean`, `exposure_at_default`, `loan_amount`, `effective_dti`).
 
+### 6.1 Power BI Dashboard Screenshots
+
+![Power BI Page 1 — Executive Overview](../reports/figures/pbi_01_executive_overview.png)
+
+![Power BI Page 2 — Risk Matrix & Trends](../reports/figures/pbi_02_risk_matrix_and_trends.png)
+
+![Power BI Page 3 — Loan Detail](../reports/figures/pbi_03_loan_detail.jpg)
+
 ---
 
 ## 7. Key Analytical Insights & Recommendations
