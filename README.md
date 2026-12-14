@@ -48,8 +48,11 @@ Loan_Risk_Project/
 │   └── loan_risk_dashboard.html            # Offline interactive HTML dashboard (slicers + 3 drill-downs)
 ├── reports/
 │   ├── 01_data_quality_report.md           # Audit of 24 zero-income joint apps, DTI, LTI & statuses
+│   ├── 01_data_quality_report.pdf          # Standalone PDF version of Data-Quality Report
 │   ├── 02_insights_summary.md              # Executive findings & underwriting recommendations
+│   ├── 02_insights_summary.pdf             # Standalone PDF version of Insights Summary
 │   ├── reconciliation_report.md            # 28-segment Python vs. SQL parity proof
+│   ├── reconciliation_report.pdf           # Standalone PDF version of Reconciliation Report
 │   ├── reconciliation_summary.csv
 │   ├── audit_metrics.json
 │   └── figures/                            # 5 publication-grade EDA & risk PNG charts
@@ -96,8 +99,8 @@ python src/generate_visuals_and_dashboard.py
 - [x] **Python Cleaning Script & EDA Notebook:** [src/clean_and_engineer.py](src/clean_and_engineer.py) & [notebooks/01_loan_default_eda_and_cleaning.ipynb](notebooks/01_loan_default_eda_and_cleaning.ipynb)
 - [x] **Automated Edge-Case Test Suite:** [tests/test_data_quality_and_pipeline.py](tests/test_data_quality_and_pipeline.py)
 - [x] **Oracle SQL Scripts (DDL, Load, Queries, Views):** [sql/oracle/](sql/oracle/)
-- [x] **Cross-Tool Reconciliation Report:** [reports/reconciliation_report.md](reports/reconciliation_report.md)
-- [x] **Data-Quality Report & Insights Summary:** [reports/01_data_quality_report.md](reports/01_data_quality_report.md) & [reports/02_insights_summary.md](reports/02_insights_summary.md)
+- [x] **Cross-Tool Reconciliation Report:** [reports/reconciliation_report.md](reports/reconciliation_report.md) & [reports/reconciliation_report.pdf](reports/reconciliation_report.pdf)
+- [x] **Data-Quality Report & Insights Summary:** [reports/01_data_quality_report.md](reports/01_data_quality_report.md) ([PDF](reports/01_data_quality_report.pdf)) & [reports/02_insights_summary.md](reports/02_insights_summary.md) ([PDF](reports/02_insights_summary.pdf))
 - [x] **Interactive Dashboard & Power BI Build Kit:** [dashboard/loan_risk_dashboard.html](dashboard/loan_risk_dashboard.html), [powerbi/DAX_Measures.dax](powerbi/DAX_Measures.dax), [powerbi/POWER_BI_BUILD_GUIDE.md](powerbi/POWER_BI_BUILD_GUIDE.md)
 - [x] **Power BI Dashboard (`.pbix`):** [powerbi/Loan_Risk_Dashboard.pbix](powerbi/Loan_Risk_Dashboard.pbix) (3 pages: *Executive Overview*, *Risk Matrix & Trends*, *Loan Detail* drill-through, 6 KPI cards, 5 slicers, 3 drill-downs)
 - [x] **Full Project Documentation (MD / DOCX / PDF):** [docs/PROJECT_DOCUMENTATION.md](docs/PROJECT_DOCUMENTATION.md), [docs/Loan_Default_Analysis_Project_Documentation.docx](docs/Loan_Default_Analysis_Project_Documentation.docx), [docs/Loan_Default_Analysis_Project_Documentation.pdf](docs/Loan_Default_Analysis_Project_Documentation.pdf)
