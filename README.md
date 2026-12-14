@@ -31,9 +31,12 @@ Loan_Risk_Project/
 │       ├── loans_cleaned.csv               # Cleaned analytical table (10,000 x 87)
 │       └── warehouse/                      # Normalized star-schema CSVs (6 tables)
 ├── docs/
-│   ├── 01_problem_statement_and_kpis.md    # Business problem, formulas & risk band rules
-│   ├── 02_star_schema_diagram.md           # Mermaid Star Schema ER diagram & dictionary
-│   └── 03_demo_video_script.md             # 4-minute walkthrough recording script
+│   ├── 01_problem_statement_and_kpis.md                   # Business problem, formulas & risk band rules
+│   ├── 02_star_schema_diagram.md                          # Mermaid Star Schema ER diagram & dictionary
+│   ├── 03_demo_video_script.md                            # 4-minute walkthrough recording script
+│   ├── PROJECT_DOCUMENTATION.md                           # Full project specification & technical report
+│   ├── Loan_Default_Analysis_Project_Documentation.docx   # Formatted Word project report
+│   └── Loan_Default_Analysis_Project_Documentation.pdf    # Print-ready PDF project report
 ├── notebooks/
 │   └── 01_loan_default_eda_and_cleaning.ipynb
 ├── powerbi/
@@ -97,4 +100,5 @@ python src/generate_visuals_and_dashboard.py
 - [x] **Data-Quality Report & Insights Summary:** [reports/01_data_quality_report.md](reports/01_data_quality_report.md) & [reports/02_insights_summary.md](reports/02_insights_summary.md)
 - [x] **Interactive Dashboard & Power BI Build Kit:** [dashboard/loan_risk_dashboard.html](dashboard/loan_risk_dashboard.html), [powerbi/DAX_Measures.dax](powerbi/DAX_Measures.dax), [powerbi/POWER_BI_BUILD_GUIDE.md](powerbi/POWER_BI_BUILD_GUIDE.md)
 - [x] **Power BI Dashboard (`.pbix`):** [powerbi/Loan_Risk_Dashboard.pbix](powerbi/Loan_Risk_Dashboard.pbix) (3 pages: *Executive Overview*, *Risk Matrix & Trends*, *Loan Detail* drill-through, 6 KPI cards, 5 slicers, 3 drill-downs)
+- [x] **Full Project Documentation (MD / DOCX / PDF):** [docs/PROJECT_DOCUMENTATION.md](docs/PROJECT_DOCUMENTATION.md), [docs/Loan_Default_Analysis_Project_Documentation.docx](docs/Loan_Default_Analysis_Project_Documentation.docx), [docs/Loan_Default_Analysis_Project_Documentation.pdf](docs/Loan_Default_Analysis_Project_Documentation.pdf)
 - [ ] **Demo Video Recording:** Use [docs/03_demo_video_script.md](docs/03_demo_video_script.md) to record your 3–4 minute walkthrough.
